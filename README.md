@@ -2,7 +2,7 @@
 
 Static site for coderisecoaching.com, deployed as the Cloudflare Worker `red-hat-50c0` from the `main` branch.
 
-- `public/index.html`: home page, packages and prices, free guide form, FAQ
+- `public/index.html`: home page, packages and prices, FAQ
 - `public/terms.html`, `public/privacy.html`: legal pages
 - `public/welcome.html`: page Stripe sends buyers to after payment
 
